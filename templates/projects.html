@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Projects & Experience — {{ profile.name }}{% endblock %}
+{% block content %}
+
+<h1>Research Experience</h1>
+{% for e in experience %}
+<div class="card">
+  <div class="row">
+    <h3>{{ e.role }}</h3>
+    <span class="period">{{ e.period }}</span>
+  </div>
+  <p class="sub">{{ e.org }}</p>
+  <ul>
+    {% for b in e.bullets %}<li>{{ b }}</li>{% endfor %}
+  </ul>
+</div>
+{% endfor %}
+
+<h1>Academic Projects</h1>
+{% for p in projects %}
+<div class="card">
+  <div class="row">
+    <h3>{{ p.title }}</h3>
+    <span class="period">{{ p.period }}</span>
+  </div>
+  <ul>
+    {% for b in p.bullets %}<li>{{ b }}</li>{% endfor %}
+  </ul>
+</div>
+{% endfor %}
+
+{% endblock %}

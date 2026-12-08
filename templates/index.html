@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block title %}{{ profile.name }} — Home{% endblock %}
+{% block content %}
+
+<section class="hero">
+  <h1>{{ profile.name }}</h1>
+  <p class="tagline">{{ profile.tagline }}</p>
+  <p class="meta">{{ profile.location }} &middot; {{ profile.email }}</p>
+</section>
+
+<section>
+  <h2>Research Summary</h2>
+  <p>
+    BS Computer Science student (CGPA: 3.61/4.0) and Research Assistant with
+    <strong>2+ years of research experience</strong> in machine learning and deep learning for
+    scientific problems. My work develops and interprets neural surrogate models (neural operators,
+    neural delay differential equations, transformers) for fractional-order epidemic dynamics and
+    extends to seismic signal processing and smart-grid digital twins. Strong foundation in
+    differential equations, numerical analysis, and the mathematical theory of deep learning,
+    with two conference papers (FUTURES 2026) and two journal submissions to Elsevier
+    <em>Array</em>. Seeking to continue this research at MBZUAI.
+  </p>
+</section>
+
+<section>
+  <h2>Research Interests</h2>
+  <ul class="tags">
+    <li>Scientific Machine Learning</li>
+    <li>Neural Operators</li>
+    <li>Neural ODEs / DDEs</li>
+    <li>Interpretable Deep Learning</li>
+    <li>Fractional-Order Dynamical Systems</li>
+    <li>AI for Science and Healthcare</li>
+    <li>Quantum Machine Learning</li>
+    <li>Digital Twins</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="card">
+    <h3>BS Computer Science</h3>
+    <p class="sub">Institute of Management Sciences (IMSciences), Peshawar, Pakistan — 2023–2027 (Expected)</p>
+    <p>CGPA: 3.61/4.0 &middot; Research Assistant since September 2023</p>
+    <p class="muted">Advisors: Dr. Rizwan, Dr. Said Khalid Shah, Dr. Nadia Gul</p>
+    <p class="muted">Relevant Coursework: Machine Learning, Deep Learning, Numerical Methods,
+       Differential Equations, Linear Algebra, Probability and Statistics</p>
+  </div>
+</section>
+
+{% endblock %}

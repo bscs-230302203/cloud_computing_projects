@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}Publications — {{ profile.name }}{% endblock %}
+{% block content %}
+
+<h1>Publications</h1>
+
+<section>
+  <h2>Conference Proceedings</h2>
+  {% for p in pubs.conferences %}
+  <div class="pub">
+    <p class="authors">{{ p.authors }}</p>
+    <p class="title"><em>{{ p.title }}</em></p>
+    <p class="venue">{{ p.venue }}</p>
+  </div>
+  {% endfor %}
+</section>
+
+<section>
+  <h2>Journal Submissions &amp; Under Review</h2>
+  {% for p in pubs.journals %}
+  <div class="pub">
+    <p class="authors">{{ p.authors }}</p>
+    <p class="title"><em>{{ p.title }}</em></p>
+    <p class="venue">{{ p.venue }} <span class="status">{{ p.status }}</span></p>
+  </div>
+  {% endfor %}
+</section>
+
+{% endblock %}

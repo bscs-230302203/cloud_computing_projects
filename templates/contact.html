@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Contact — {{ profile.name }}{% endblock %}
+{% block content %}
+
+<h1>Contact</h1>
+<div class="card">
+  <p><strong>Email:</strong> <a href="mailto:{{ profile.email }}">{{ profile.email }}</a></p>
+  <p><strong>Phone:</strong> {{ profile.phone }}</p>
+  <p><strong>Location:</strong> {{ profile.location }}</p>
+</div>
+
+<section>
+  <h2>Technical Skills</h2>
+  {% for category, items in skills.items() %}
+  <div class="card">
+    <h3>{{ category }}</h3>
+    <p>{{ items }}</p>
+  </div>
+  {% endfor %}
+</section>
+
+<section>
+  <h2>Languages</h2>
+  <p>English (Fluent), Urdu (Native), Pashto (Native)</p>
+</section>
+
+<section>
+  <h2>References</h2>
+  <p>Dr. Rizwan (IMSciences) &middot; Dr. Said Khalid Shah (UST Bannu) &middot; Dr. Nadia Gul (SBKWU)</p>
+</section>
+
+{% endblock %}
